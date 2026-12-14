@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abodaniel435-rgb.github.io/acre-atlas/sitemap.xml
